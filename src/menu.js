@@ -369,14 +369,16 @@ function diffMenu() {
   stroke("WHITE");
   strokeWeight(4*WINDOWMULTIPLIER);
 
+  fill('black');
   rect(width/2,3*height/4,170*WINDOWMULTIPLIER,64*WINDOWMULTIPLIER)
 
   textSize(32*WINDOWMULTIPLIER);
 
-  if (mouseX > (width/2) - (128*WINDOWMULTIPLIER) && 
-    mouseX < ((width/2) - (128*WINDOWMULTIPLIER)) + 256*WINDOWMULTIPLIER && 
-    mouseY > (height/2.5) - (128*WINDOWMULTIPLIER) && 
-    mouseY < ((height/2.5) - (128*WINDOWMULTIPLIER)) + 256*WINDOWMULTIPLIER) {
+  if (
+    mouseX > (width/2) - (225*WINDOWMULTIPLIER) && 
+    mouseX < (width/2) + 225*WINDOWMULTIPLIER && 
+    mouseY > height - (75*WINDOWMULTIPLIER) && 
+    mouseY < height - (25*WINDOWMULTIPLIER)) {
     fill(64,49,141);
     if (mouseIsClicked) {
       currentBattleDif = currentDif;
@@ -399,6 +401,15 @@ function diffMenu() {
   else {
     fill(120,105,196);
   }  
+
+  rect((width/2),height - (50*WINDOWMULTIPLIER),450*WINDOWMULTIPLIER,50*WINDOWMULTIPLIER)
+
+  push();
+    fill('white');
+    noStroke();
+    text("PLAY",(width/2),height - (37*WINDOWMULTIPLIER))
+    text((currentDif + 1) + "/" + (jsonArray[currentJSONIndex].difs.length + 1),width/2,3*height/4 + (13*WINDOWMULTIPLIER))
+  pop();
 
   if (jsonArray[currentJSONIndex - 1]) {
     if (mouseX > (width/2) - (243*WINDOWMULTIPLIER) && 
