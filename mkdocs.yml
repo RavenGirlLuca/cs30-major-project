@@ -2,3 +2,6 @@ site_name: Tower of the Prismatic Witch Modding Docs
 theme:
   name: readthedocs
   highlightjs: true
+nav:
+  - Home: index.md
+  - Test: test.md
