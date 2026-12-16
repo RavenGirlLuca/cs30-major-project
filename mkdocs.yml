@@ -4,4 +4,4 @@ theme:
   highlightjs: true
 nav:
   - Home: index.md
-  - Test: test.md
+  - File Structure: structure.md
