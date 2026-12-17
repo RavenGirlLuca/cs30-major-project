@@ -35,9 +35,11 @@ You are not limited to just one image, audio, or behaviour file inside your mod,
 
 ## cover.png
 
-The cover.png file is a fundamental file within the mod, it is automatically loaded when the game opens, and is drawn alongside your mods name and description when viewing your mod inside the in-game database. The file is required to be named cover, any other name will NOT be loaded, but the file will load with any other image file extension (png, gif, jpg).
+The cover.png file is a fundamental file within the mod, it is automatically loaded when the game opens, and is drawn alongside your mods name and description when viewing your mod inside the in-game database. The file is not required to be named cover.png, as long as you declare it properly inside the index.json file.
 
 ## SRC Folder
+
+The source folder is what contains your mods actual content, like the images it uses, music it plays, and its behaviour files. the file is required to be named src, otherwise manifest.json wont be able to find your mods content.
 
 ### Images
 
