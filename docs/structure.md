@@ -43,6 +43,12 @@ The source folder is what contains your mods actual content, like the images it 
 
 ### Images
 
+Images should be placed inside the source folder. Images will be loaded into memory with the same name as its file name excluding the extension. An image can be called as the Cover-Art for your battle, as the enemies image, for projectiles, or for the backgroud.
+
 ### Audio
 
+Audios should be placed inside the source folder. Audios will be loaded into memory with the same name as its file name excluding the extension. Currently, audios will only play for the BG music during the fight.
+
 ### Behavior JSON
+
+See the [Behavior JSON](behaviour.md) for details

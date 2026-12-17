@@ -5,3 +5,4 @@ theme:
 nav:
   - Home: index.md
   - File Structure: structure.md
+  - Behaviour JSON: behaviour.md
