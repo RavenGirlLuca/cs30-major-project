@@ -1,12 +1,26 @@
-#Mod Structure
-##SRC Folder
+# Mod Structure
 
-###Images
+## SRC Folder
 
-###Audio
+A TotPW mod exists as a single folder within the mod Github Repo, that can be called and downloaded from the mod menu in game.
+A mod consists of several files:
 
-###Battle JSON
+- A manifest.json File
+- A cover.png File
+- A src Folder
+  
+Within the source (src) folder, there are several files:
 
-##cover.png
+- Images
+- Audio Files
+- A .json File containing the Mods Behaviour
 
-##manifest.json
+### Images
+
+### Audio
+
+### Battle JSON
+
+## cover.png
+
+## manifest.json
