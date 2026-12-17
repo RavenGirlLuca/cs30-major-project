@@ -17,6 +17,24 @@ Within the source (src) folder, there are several files:
 - Audio Files
 - A .json File containing the Mods Behaviour
 
+## manifest.json
+
+The manifest.json file is a fundamental file within the mod, being what declares what files inside the source folder should and shouldn't be loaded into the game when the mod is loaded. The file is required to be named manifest.json, any other name will NOT be loaded.
+
+The files structure will look similar to this.
+
+```json
+[
+    "image.png",
+    "audio.ogg",
+    "behavior.json"
+]
+```
+
+You are not limited to just one image, audio, or behaviour file inside your mod, you may add as many as you wish.
+
+## cover.png
+
 ## SRC Folder
 
 ### Images
@@ -24,7 +42,3 @@ Within the source (src) folder, there are several files:
 ### Audio
 
 ### Battle JSON
-
-## cover.png
-
-## manifest.json
