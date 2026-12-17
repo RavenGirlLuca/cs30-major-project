@@ -39,7 +39,7 @@ The cover.png file is a fundamental file within the mod, it is automatically loa
 
 ## SRC Folder
 
-The source folder is what contains your mods actual content, like the images it uses, music it plays, and its behaviour files. the file is required to be named src, otherwise manifest.json wont be able to find your mods content.
+The source folder is what contains your mods actual content, like the images it uses, music it plays, and its behaviour files. the folder is required to be named src, otherwise manifest.json wont be able to find your mods content.
 
 ### Images
 
