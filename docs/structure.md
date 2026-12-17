@@ -35,10 +35,12 @@ You are not limited to just one image, audio, or behaviour file inside your mod,
 
 ## cover.png
 
+The cover.png file is a fundamental file within the mod, it is automatically loaded when the game opens, and is drawn alongside your mods name and description when viewing your mod inside the in-game database. The file is required to be named cover, any other name will NOT be loaded, but the file will load with any other image file extension (png, gif, jpg).
+
 ## SRC Folder
 
 ### Images
 
 ### Audio
 
-### Battle JSON
+### Behavior JSON
