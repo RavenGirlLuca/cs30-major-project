@@ -9,7 +9,7 @@ A mod consists of several files:
 
 - A [manifest.json](#manifestjson) File
 - A [cover.png](#coverpng) File
-- A [src](#src-Folder) Folder
+- A [src](#src-folder) Folder
   
 Within the source (src) folder, there are several files:
 
