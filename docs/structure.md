@@ -49,6 +49,8 @@ Images should be placed inside the source folder. Images will be loaded into mem
 
 Audios should be placed inside the source folder. Audios will be loaded into memory with the same name as its file name excluding the extension. Currently, audios will only play for the BG music during the fight.
 
+Audio currently only supports .ogg, .wav, and .mp3 currently, any over formats will not be loaded into memory. if you need to use a diffrent format contact me and I will add it to the list of accepted formats 
+
 ### Behavior JSON
 
 See the [Behavior JSON](behaviour.md) for details
