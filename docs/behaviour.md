@@ -146,3 +146,12 @@ As of version "0.4.1-BETA" there are 3 spawn types:
     - angle = ((((maxAng - minAng) / amount) * i) + minAng) + (currentLoop * paramater3);
     - specialX = (Math.cos(radians(ang)) * sdist) + x;
     - specialY = (Math.sin(radians(ang)) * sdist) + y;
+
+## Example
+
+TEST
+
+<audio controls preload="metadata">
+  <source src="_static/music.ogg" type="audio/ogg">
+  Your browser does not support the audio element.
+</audio>
