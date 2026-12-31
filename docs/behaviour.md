@@ -152,11 +152,11 @@ As of version "0.4.1-BETA" there are 3 spawn types:
 TEST
 
 <audio controls preload="metadata">
-  <source src="/docs/_static/which_brand_of_mustard_shall_i_buy.ogg" type="audio/ogg">
+  <source src="docs/_static/which_brand_of_mustard_shall_i_buy.ogg" type="audio/ogg">
   Your browser does not support the audio element.
 </audio>
 
 <audio controls preload="metadata">
-  <source src="/_static/which_brand_of_mustard_shall_i_buy.ogg" type="audio/ogg">
+  <source src="_static/which_brand_of_mustard_shall_i_buy.ogg" type="audio/ogg">
   Your browser does not support the audio element.
 </audio>
