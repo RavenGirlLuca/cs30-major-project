@@ -4,5 +4,6 @@ theme:
   highlightjs: true
 nav:
   - Home: index.md
-  - File Structure: structure.md
-  - Behaviour JSON: behaviour.md
+  - File Structure:  structure.md
+  - Behaviour JSON:  behaviour.md
+  - Example Project: example.md
