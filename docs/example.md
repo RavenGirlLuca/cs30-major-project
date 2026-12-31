@@ -16,3 +16,20 @@ First, well start with our assets, As stated in [File Structure](structure.md) O
   <source src="../_static/music.ogg" type="audio/ogg">
   Your browser does not support the audio element. https://opengameart.org/content/which-brand-of-mustard-shall-i-buy
 </audio> 
+
+We will be naming our mod "exampleMod", and we will place our assets inside "src"
+
+![File Structure At This Stage](../_static/Screenshot_20261231_162807.png)
+
+We will now make a manifest file and a cover photo (which will be the same as my enemy photo)
+
+![File Structure At This Stage](../_static/Screenshot_20261231_163807.png)
+
+```json
+[
+  "exampleBullet.png",
+  "exampleEnemy.png",
+  "exampleMusic.ogg",
+  "exampleMod.json" this will exist soon
+]
+```
